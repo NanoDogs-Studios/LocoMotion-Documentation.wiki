@@ -6,9 +6,13 @@ Below is a list to all console commands.
 ## Log
 
 Format example: log "this is the format! you can have as much text in this string as you want!"
+
 Command Name: log
+
 Description: Print a message to the console.
+
 Additional Notes: none
+
 
 ## Map
 
@@ -39,44 +43,69 @@ Unity sees it scenes as maps in your build settings, the first being a build ind
 ## God
 
 Format example: god
+
 Command Name: god
+
 Description: Toggles god mode.
+
 Additional Notes: None
+
 
 ## Kill
 Format example: kill
+
 Command Name: kill
+
 Description: Kills you.
+
 Alternate Commands: suicide
+
 Additional Notes: None
+
 
 ## Killplayer
 
 Format example: killplayer "LaymPuppeh"
+
 Command Name: killplayer
+
 Description: Kills a player in the lobby (host-only).
+
 Additional Notes: Can only be activated in Multiplayer and you must be the host of the lobby.
+
 
 ## Debug
 
 Format example: debug
+
 Command Name: debug
+
 Description: Enables the debug menu, allowing adjustment for all movement variables, including speed and jump force.
+
 Addition Notes: Please note: if some features are missing from the debug menu, it is still in development.
+
 
 
 ## Showtriggers
 
 Format example: showtriggers
+
 Command Name: showtriggers
+
 Description: Shows all the box colliders with isTrigger on
+
 Additional Notes: Can also be activated with Debug Menu (debug).
+
 ## Hideconsole
 
 Format example: hideconsole
+
 Command Name: hideconsole
+
 Description: Hides the console.
+
 Additional Notes: None
+
 
 ## IN DEVELOPMENT:
 Keep in mind, these commands are still being changed and more commands are being created.
