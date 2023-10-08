@@ -5,4 +5,6 @@ This covers everything LocoMotion-related: all types of obstacles, the editor, t
 helpful links:
 * [LocoEditor](https://github.com/NanoDogs-Studios/LocoMotion-Documentation/wiki/LocoEditor)
 * [LocoConsole](https://github.com/NanoDogs-Studios/LocoMotion-Documentation/wiki/LocoConsole)
+
+
 ![LocoMotionBoxTR](https://github.com/NanoDogs-Studios/LocoMotion-Documentation/assets/LocoMotionBoxTR)
