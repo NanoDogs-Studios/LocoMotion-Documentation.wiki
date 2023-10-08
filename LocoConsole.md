@@ -13,10 +13,15 @@ Additional Notes: none
 ## Map
 
 Format example: map "Level 1"
+
 Command Name: map
+
 Description: Changes scene to a specific one. (ensure correct scene name, refer to documentation for details.)
+
 Alternate Commands: changemap
+
 Additional Notes: make sure the scene name matches the inputed string, example: map "Level 1"
+
 Map List (In order of build index):
 
 0. Boot
