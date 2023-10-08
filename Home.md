@@ -7,4 +7,4 @@ helpful links:
 * [LocoConsole](https://github.com/NanoDogs-Studios/LocoMotion-Documentation/wiki/LocoConsole)
 
 
-![LocoMotionBoxTR](https://github.com/NanoDogs-Studios/LocoMotion-Documentation/assets/LocoMotionBoxTR)
+![LocoMotionBoxTR](https://github.com/NanoDogs-Studios/LocoMotion-Documentation/assets/LocoMotionBoxTR.png)
