@@ -66,6 +66,12 @@ Format example: showtriggers
 Command Name: showtriggers
 Description: Shows all the box colliders with isTrigger on
 Additional Notes: Can also be activated with Debug Menu (debug).
+## Hideconsole
+
+Format example: hideconsole
+Command Name: hideconsole
+Description: Hides the console.
+Additional Notes: None
 
 ## IN DEVELOPMENT:
 Keep in mind, these commands are still being changed and more commands are being created.
