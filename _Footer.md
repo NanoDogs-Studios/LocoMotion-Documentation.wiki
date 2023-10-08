@@ -3,10 +3,10 @@
 ***
 
 ### Our games:
-*Gore Encore
-*LocoMotion
-*LocoMotion: The Revival
-*Food Fly
+* Gore Encore
+* LocoMotion
+* LocoMotion: The Revival
+* Food Fly
 
 ### Contact Info:
-nanodogss@gmail.com
+* nanodogss@gmail.com
