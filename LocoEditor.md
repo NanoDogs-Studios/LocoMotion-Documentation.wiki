@@ -24,7 +24,7 @@ an Inclined ladder, the ones that dont have support.
 A nomal Ladder
 
 
-## Pendulums:
+## Pendulums
 The pendulums are quick swinging spheres that's speed can be adjusted.
 Their purpose is to collide with the player at a fast rate.
 ### Pendulum (Tier 1)
