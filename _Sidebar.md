@@ -2,11 +2,17 @@
 
 <br>
 
-<kbd> <br> [Title][Link] <br> </kbd>
+<kbd> <br> [Buy LocoMotion 1!][Link1] <br> </kbd>
 
 <br>
 
-Buy LocoMotion 2!
+
+<br>
+
+<kbd> <br> [Buy LocoMotion 2!][Link2] <br> </kbd>
+
+<br>
+
 
 
 
@@ -15,4 +21,5 @@ Buy LocoMotion 2!
 
 <!---------------------------------------------------------------------------->
 
-[Link]: #
+[Link1]: https://store.steampowered.com/app/2123510/LocoMotion/
+[Link1]: not out lol
