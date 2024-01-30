@@ -1,0 +1,1 @@
+Spikes are sharp, pointy objects that jump out of the ground in an attempt to stab the player
