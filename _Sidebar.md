@@ -19,4 +19,4 @@
 <!---------------------------------------------------------------------------->
 
 [Link1]: https://store.steampowered.com/app/2123510/LocoMotion/
-[Link2]: not out lol
+[Link2]: #
