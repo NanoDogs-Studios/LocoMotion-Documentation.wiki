@@ -7,4 +7,4 @@ A Pendulum is a swinging ball that deals damage and ragdolls the player upon imp
 >> Speed: 2
 >>
 >> Damage: 15
-
+> 
